@@ -31,5 +31,6 @@ Weekly, or when they ask "how am I doing?". Keep it short: one screen, or under 
 3. **What moved**: skills that went from practicing to independent, with the evidence.
 4. **What keeps coming back**: the two or three most frequent mistakes from `state.md`.
 5. **Next week's focus**: one or two points, chosen from those mistakes and the syllabus.
+6. **Then and now**, when `journal-log.md` has an entry from about a month earlier: one line on what an old entry shows next to a recent one, such as longer sentences or a mistake that's gone. Progress is hard to see week to week and easy to see over a month.
 
 Be encouraging and honest. Name real progress; don't inflate it.

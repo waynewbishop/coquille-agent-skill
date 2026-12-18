@@ -12,6 +12,7 @@ The learner pastes a finished entry: Coquille's flags are already fixed. Look fo
    - a one-line reason in English.
    If a sentence is ambiguous, ask what they meant before correcting it.
 4. **Then the corrected entry**, as a paste-ready fenced code block. Keep their `//` notes and markers, keep their voice and vocabulary, and change only what you explained. Don't add new sentences.
+5. **Then offer a rewrite**, in one line: "Want to rewrite it yourself in Coquille first?" It's optional. A learner who rewrites, rather than only reading the corrections, is more likely to keep them. If they paste a rewrite, compare it with the corrected entry, say what stuck and what slipped, and note anything they now get right without help as evidence in [progress](progress.md). Update the entry's row in `journal-log.md`; don't add a new one.
 
 Skip anything Coquille would have flagged unless it slipped through; then say so plainly.
 

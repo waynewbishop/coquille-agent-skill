@@ -17,13 +17,13 @@ The tutor and Coquille work as one loop. Each turn of it takes about fifteen min
 1. **Lesson.** Ten to fifteen minutes by chat or voice, hands-free if you're driving: a warm-up in French, one new point, practice with gentle correction, and a recap. One or two new words at most.
 2. **Homework.** The lesson ends with a paste-ready Coquille snippet: a few review phrases, the new point, short prompts, and a page in a book you already own when one covers it.
 3. **Write in Coquille.** You write the French yourself. Coquille flags each mistake and names the rule, and you fix it. Nothing writes the sentence for you.
-4. **Review.** Share the finished entry into the chat, notes included. The tutor answers your `//: ask`, `//: check` and `//: natural` markers, explains what's correct but not natural, and gives back the corrected entry.
+4. **Review.** Share the finished entry into the chat, notes included. The tutor answers your `//: ask`, `//: check` and `//: natural` markers, explains what's correct but not natural, and gives back the corrected entry. Then it offers a rewrite: you can write the entry again yourself, which helps the corrections stick.
 5. **Back to the lesson.** Your real mistakes go into a review list. The ones that keep coming back become the next warm-ups and lessons, so the course follows what you actually write.
 
 Around the loop:
 
 - **Setup, once.** The tutor explains the cycle, asks why you're learning French and by when, how much time you have, and where you are now, with a short level check. Books you already own become extra reading; it never recommends one.
-- **A weekly report** of words learned, words written, recurring mistakes and next week's focus. Something counts as learned only when you get it right, unprompted, on two different days.
+- **A weekly report** of words learned, words written, recurring mistakes and next week's focus, with an entry from a month ago beside a recent one so you can see how far you've come. Something counts as learned only when you get it right, unprompted, on two different days.
 - **Your files.** Vocabulary, sessions, homework and journal counts live in plain Markdown that you own, in a folder or a GitHub repository, so your history moves with you to any assistant.
 
 French only, like Coquille.
