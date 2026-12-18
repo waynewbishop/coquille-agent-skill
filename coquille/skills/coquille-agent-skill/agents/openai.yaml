@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coquille French Tutor"
+  short_description: "Daily French lessons and reviews for Coquille writers"
+  default_prompt: "Use $coquille-agent-skill to give me today's French lesson."

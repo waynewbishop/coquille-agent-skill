@@ -1,0 +1,15 @@
+{
+  "name": "coquille-agent-skill",
+  "description": "A French tutor that teaches alongside the Coquille journal app.",
+  "owner": {
+    "name": "Wayne Bishop",
+    "url": "https://github.com/waynewbishop"
+  },
+  "plugins": [
+    {
+      "name": "coquille",
+      "source": "./coquille",
+      "description": "A French tutor for Coquille writers: sets goals and a syllabus, gives short daily lessons with Coquille homework, reviews finished journal entries, and reports progress from the learner's own files."
+    }
+  ]
+}

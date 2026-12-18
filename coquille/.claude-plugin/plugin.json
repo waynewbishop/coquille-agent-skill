@@ -1,0 +1,17 @@
+{
+  "name": "coquille",
+  "displayName": "Coquille French Tutor",
+  "version": "0.1.0",
+  "description": "A French tutor for Coquille writers: sets goals and a syllabus, gives short daily lessons with Coquille homework, reviews finished journal entries, and reports progress from the learner's own files.",
+  "author": {
+    "name": "Wayne Bishop",
+    "url": "https://github.com/waynewbishop"
+  },
+  "homepage": "https://github.com/waynewbishop/coquille-agent-skill",
+  "repository": "https://github.com/waynewbishop/coquille-agent-skill",
+  "supportUrl": "https://github.com/waynewbishop/coquille-agent-skill/issues",
+  "privacyPolicyUrl": "https://github.com/waynewbishop/coquille-agent-skill/blob/main/PRIVACY.md",
+  "license": "Apache-2.0",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["french", "language-learning", "tutor", "journaling", "coquille"]
+}
