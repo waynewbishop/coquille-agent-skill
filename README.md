@@ -43,15 +43,19 @@ Then start with a message such as "Let's set up my French" or "Today's lesson". 
 
 ## Claude.ai
 
-From the repository root, package the skill in a ZIP with `coquille-agent-skill/` as its top-level folder.
+On the Claude website and the desktop and mobile apps, a skill is added as a ZIP file.
+
+1. Download `coquille-agent-skill-<version>.zip` from the [latest release](https://github.com/waynewbishop/coquille-agent-skill/releases/latest). Don't unzip it.
+2. In Claude, open **Customize > Skills**, add the ZIP and switch the skill on. Code execution must be on as well.
+3. To keep your files between conversations, use it in a project with a connected folder or GitHub repository; otherwise the tutor ends each session with a summary to bring back next time.
+
+[Claude custom skill packaging](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
+
+To build the ZIP yourself from a checkout, keep `coquille-agent-skill/` as its top-level folder and leave out the Codex-only `agents/` folder:
 
 ```bash
 (cd coquille/skills && zip -r ../../coquille-agent-skill.zip coquille-agent-skill -x 'coquille-agent-skill/agents/*' '*/.DS_Store')
 ```
-
-Upload the ZIP under **Customize > Skills** and enable it. To keep your files between conversations, use it in a project with a connected folder or GitHub repository; otherwise the tutor ends each session with a summary to bring back next time.
-
-[Claude custom skill packaging](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
 
 ## Codex
 
