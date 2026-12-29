@@ -16,6 +16,8 @@ Coquille checks as the learner types, on the device: spelling, word-level gramma
 - **Everyday expressions**: *avoir faim*, *avoir … ans*, *j'ai froid* not *je suis froid*, *il fait* weather, time and *heure* formats, *et* vs *est*, numbers, countries and regions (*en France*, *au Canada*), negation with *ne … pas*.
 - **Common word-choice slips** from English: *faire une décision*, *demander une question*, *prendre une marche*, *ça fait du sens*, *je suis excité*, *sur la télé*, *pour deux ans* (for a duration that's over).
 - **Look-alikes**: *sava*, *ilya*, *ils son*.
+- **Another language**: an English, Spanish, Italian, Portuguese or German sentence of three words or more in the French is flagged as not French.
+- **Capitals French doesn't use**: days, months and languages mid-sentence (*Lundi*, *Décembre*, *Anglais*) are flagged for lowercase. Their accents are checked with a capital too (*Decembre* → *décembre*).
 
 ## Coquille misses these
 
@@ -36,6 +38,8 @@ Teach these in lessons and look for them in reviews.
 - **Word order of fixed time phrases**: *deux ans il y a*, *hier ce soir*.
 - **Meaning**: a sentence that compiles but says something the learner didn't mean. Only the tutor can ask what they meant.
 - **Natural vs correct**: French that is grammatical but that a French speaker wouldn't say.
+- **Short bits of another language**: one or two words (*okay*, *sorry*, *por favor*) aren't flagged as another language.
+- **Typos in capitalised words mid-sentence**: a capital that doesn't start a sentence is taken as a name (*Elliott*, *Woodinville*) and isn't spell-checked, so a typo in any other capitalised word passes. Days, months, languages and holidays (*Noël*) are the exception: they're still checked.
 
 ## Coquille's review markers
 

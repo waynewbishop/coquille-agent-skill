@@ -1,6 +1,6 @@
 # Coquille homework snippets
 
-Coquille is a French compiler. `//` notes and `/* */` blocks are notes it skips; everything else is checked as French. Homework is a snippet the learner pastes into a new Coquille entry, writes under, and fixes until Coquille is happy.
+Coquille is a French compiler. `//` notes and `/* */` blocks are notes it skips; everything else is checked as French. Homework is a snippet the learner pastes into a new Coquille entry, writes under, and fixes until Coquille is happy. Use a new entry, not one of Coquille's examples: examples aren't saved unless the learner chooses Save as New Entry.
 
 ## Coquille's notation
 
