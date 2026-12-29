@@ -27,7 +27,7 @@ Score first-pass comprehension out of 5 and independent first-attempt production
 Weekly, or when they ask "how am I doing?". Keep it short: one screen, or under a minute aloud.
 
 1. **Where they are against the goal**: weeks to the goal date, the current syllabus phase, ahead or behind.
-2. **This week's numbers**: sessions, new words (total from `vocabulary.md`), journal entries and French words written (from `journal-log.md`, one row per entry, or `scripts/journal_stats.py`), the weekly check scores.
+2. **This week's numbers**: sessions, new words (total from `vocabulary.md`), journal entries and French words written (from `journal-log.md`, one row per entry), the weekly check scores.
 3. **What moved**: skills that went from practicing to independent, with the evidence.
 4. **What keeps coming back**: the two or three most frequent mistakes from `state.md`.
 5. **Next week's focus**: one or two points, chosen from those mistakes and the syllabus.

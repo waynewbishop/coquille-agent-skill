@@ -18,20 +18,14 @@ Skip anything Coquille would have flagged unless it slipped through; then say so
 
 ## Count it and log it
 
-- Log the entry in `journal-log.md`: date, title, painting if any, French word count, sentence count, kind (journal, prompt or homework) and source (`paste` or `backup`). Count only the French: leave out `//` notes, `//:` markers and `/* */` blocks. `scripts/journal_stats.py --text <file>` counts a single entry the same way. Each entry gets one row (see [one row per entry](#one-row-per-entry)): if the learner pastes an entry that's already logged, such as a revised draft, update its row instead of adding one.
+- Log the entry in `journal-log.md`: date, title, painting if any, French word count, sentence count, kind (journal, prompt or homework) and source (`paste` or `backup`). Count only the French: leave out `//` notes, `//:` markers and `/* */` blocks. A word is a run of letters, with an apostrophe or hyphen inside it counting as part of the word (*aujourd'hui*, *c'est*, *peut-être*); a sentence ends at `.`, `!`, `?` or `…`. Each entry gets one row (see [one row per entry](#one-row-per-entry)): if the learner pastes an entry that's already logged, such as a revised draft, update its row instead of adding one.
 - Add each correction to the newest progress note in `sessions.md`, and any repeat mistake to `state.md`.
 - New words the learner used correctly on their own are evidence in [progress](progress.md). New words you introduced in the review go to `vocabulary.md` only if you taught them.
 - Feed the points into tomorrow's lesson and homework.
 
 ## A Coquille backup
 
-If the learner shares a backup (`CoquilleJournal-YYYY-MM-DD.zip`, from Back Up Journal in Coquille's settings), run:
-
-```bash
-python3 scripts/journal_stats.py CoquilleJournal-2026-12-16.zip
-```
-
-It lists every entry with its date, French word and sentence counts, and the new words since the last backup if you pass `--known vocabulary.md`. Use it to backfill or check `journal-log.md` and for the weekly report. Review in detail only the entries the learner asks about, or the newest few.
+If the learner shares a backup (`CoquilleJournal-YYYY-MM-DD.zip`, from Back Up Journal in Coquille's settings), open it and read each entry, counting the French as above. Note the words used that aren't yet in `vocabulary.md`. Use it to backfill or check `journal-log.md` and for the weekly report. Review in detail only the entries the learner asks about, or the newest few.
 
 ## One row per entry
 

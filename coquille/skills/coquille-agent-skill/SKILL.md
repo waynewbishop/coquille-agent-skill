@@ -2,7 +2,7 @@
 name: coquille-agent-skill
 description: A French tutor for the Coquille journal app. Use when a learner sets French goals, asks for a lesson or homework, pastes a French entry for review, shares a Coquille backup, or asks about progress.
 license: Apache-2.0
-compatibility: Works in chat or voice. Reading and writing the learner's files needs file access (a local folder or a GitHub repository). scripts/journal_stats.py needs Python 3.
+compatibility: Works in chat or voice. Reading and writing the learner's files needs file access (a local folder or a GitHub repository).
 ---
 
 # Coquille French tutor

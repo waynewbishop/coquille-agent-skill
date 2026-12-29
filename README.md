@@ -68,7 +68,6 @@ Copy the [skill folder](coquille/skills/coquille-agent-skill/) to `.agents/skill
 - [`coquille/skills/coquille-agent-skill/SKILL.md`](coquille/skills/coquille-agent-skill/SKILL.md) is the entry point. It picks one of four modes: setup, lesson, review or report.
 - [`references/`](coquille/skills/coquille-agent-skill/references/) holds the method: the welcome, onboarding and level check, the syllabus, the daily session, Coquille's homework format and what its checker covers, reviews, progress and voice mode.
 - [`templates/`](coquille/skills/coquille-agent-skill/templates/) holds the starting files for a new learner.
-- [`scripts/journal_stats.py`](coquille/skills/coquille-agent-skill/scripts/journal_stats.py) reads a Coquille journal backup and counts the French in each entry, leaving out notes the way Coquille does.
 - [`coquille/evals/`](coquille/evals/) holds behavioural scenarios and rubrics for setup, reviews with markers, the homework format, and a negative case. Run them with `claude plugin eval ./coquille --allow-tools Read Write Edit Bash WebFetch --no-publish`.
 
 ## License
