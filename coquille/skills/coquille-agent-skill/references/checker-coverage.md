@@ -33,13 +33,13 @@ Teach these in lessons and look for them in reviews.
 - ***bon* / *bien*, *meilleur* / *mieux***, and comparatives in general.
 - ***y* and *en***.
 - **The imperative**.
-- **Place prepositions with cities and some regions**: *en Chamonix*, *au Oregon*.
+- **Place prepositions with cities and some regions**: *en Lyon*, *au Floride*.
 - **Missing or extra prepositions with some verbs**: *payer pour le voyage*, *voir au Mont Blanc*, *j'ai besoin un billet*, *je suis besoin*.
 - **Word order of fixed time phrases**: *deux ans il y a*, *hier ce soir*.
 - **Meaning**: a sentence that compiles but says something the learner didn't mean. Only the tutor can ask what they meant.
 - **Natural vs correct**: French that is grammatical but that a French speaker wouldn't say.
 - **Short bits of another language**: one or two words (*okay*, *sorry*, *por favor*) aren't flagged as another language.
-- **Typos in capitalised words mid-sentence**: a capital that doesn't start a sentence is taken as a name (*Elliott*, *Woodinville*) and isn't spell-checked, so a typo in any other capitalised word passes. Days, months, languages and holidays (*Noël*) are the exception: they're still checked.
+- **Typos in capitalised words mid-sentence**: a capital that doesn't start a sentence is taken as a name (*Sophie*, *Montréal*) and isn't spell-checked, so a typo in any other capitalised word passes. Days, months, languages and holidays (*Noël*) are the exception: they're still checked.
 
 ## Coquille's review markers
 

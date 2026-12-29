@@ -7,7 +7,7 @@ Filled in at setup. Change it when the learner's goal or life changes.
 - **Goal date:** (or "none: steady pace")
 - **Time:** (minutes a day, which days)
 - **Where they practise:** (desk, car, walking; voice or chat)
-- **Time zone:** (for example America/Los_Angeles)
+- **Time zone:** (for example Europe/Paris)
 - **Files live in:** (a folder path, or a GitHub repository, and whether commits and pushes are allowed)
 - **Writes in Coquille:** (yes or no; backup about once a week)
 
