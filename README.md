@@ -4,6 +4,14 @@ Coquille Agent Skill is a French tutor that works alongside [Coquille](https://g
 
 It works in chat or by voice, including hands-free in the car. Your progress lives in plain Markdown files that you own, in a folder on your computer or a GitHub repository, so it moves with you to any assistant.
 
+## What is Coquille?
+
+Coquille is a French writing journal for iPhone, iPad and Mac. You write about your day in French, and it checks each sentence as you type, the way a compiler checks code. When it flags a phrase, tap it to see the rule, then try the fix yourself or reveal it if you're stuck. Once an entry is clean, you can listen to it read aloud in French, ask what a phrase means, and switch on the English translation. A painting can set the scene when you're not sure what to write about.
+
+It doesn't write French for you. You do the writing, and Coquille makes sure you notice every mistake. Coquille is in beta and needs iOS 27, iPadOS 27 or macOS 27: see [Coquille's page](https://github.com/waynewbishop/quiver-demo-coquille) to join.
+
+You can use this tutor without Coquille, pasting your French straight into the chat, but the two are built to work together.
+
 ## The learning cycle
 
 The tutor and Coquille work as one loop. Each turn of it takes about fifteen minutes of lesson and a short piece of writing, and each turn feeds the next.
