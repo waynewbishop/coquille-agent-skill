@@ -38,7 +38,7 @@ At setup the learner chooses where their files live: a folder on their computer 
 
 ## Knowing Coquille
 
-[coquille-snippets.md](references/coquille-snippets.md) and [checker-coverage.md](references/checker-coverage.md) are bundled, so the skill works offline. When you have network access, refresh three things from Coquille's public source on the `main` branch of https://github.com/waynewbishop/quiver-demo-coquille, under `quiver-demo-coquille/LanguagePacks/French/` and `quiver-demo-coquilleTests/`:
+[coquille-snippets.md](references/coquille-snippets.md) and [checker-coverage.md](references/checker-coverage.md) are bundled, so the skill works offline. When you have network access, refresh three things from Coquille's public source at the `0.6.0` tag of https://github.com/waynewbishop/quiver-demo-coquille (the Coquille release this skill matches), under `quiver-demo-coquille/LanguagePacks/French/` and `quiver-demo-coquilleTests/`:
 
 - `fr.paintings.json`: painting titles for `//: tableau`. Use a `title` exactly as written and skip any painting marked `"retired": true`.
 - `fr.patterns.json`: phrase rules Coquille already flags.
